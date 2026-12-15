@@ -27,7 +27,7 @@ Setelah mempelajari seluruh materi dalam repository ini, diharapkan pembaca mamp
 
 Materi utama tersedia dalam satu file Markdown:
 
-**[DATA_CENTER_FOUNDATION_MODULE_01-13.md](./DATA_CENTER_FOUNDATION_MODULE_01-13.md)**
+**[DATA_CENTER_FOUNDATION_MODULE_01-13.md](./DATA_CENTER_FOUNDATION_MODULE.md)**
 
 Materi mencakup 13 modul berikut:
 
