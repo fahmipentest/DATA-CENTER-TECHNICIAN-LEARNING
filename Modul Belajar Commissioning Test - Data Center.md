@@ -127,6 +127,8 @@ Data center memakai sistem 3 fasa. Di Indonesia umumnya 400 V antar fasa (L-L) d
 
 **Trip** berarti pemutus terputus otomatis karena proteksi. Jangan di-reset tanpa tahu penyebabnya.
 
+<img width="1536" height="1024" alt="Designer" src="https://github.com/user-attachments/assets/dadadc80-5e0a-499e-b253-60995db4d8f3" />
+
 ### 2.5 Latihan
 
 1. Hitung kVA dan kW dari 400 V, 150 A, PF 0,95.
