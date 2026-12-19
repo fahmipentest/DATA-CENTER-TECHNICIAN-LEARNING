@@ -66,6 +66,9 @@ Urutan yang tepat mengikuti prosedur LOTO di site Anda.
 
 Helm, sepatu safety, kacamata pelindung, sarung tangan sesuai tugas, pelindung telinga (ruang genset dan chiller), rompi reflektif. Untuk pekerjaan listrik tertentu ada APD khusus (sarung tangan berinsulasi, face shield arc-rated), hanya dipakai sesuai pelatihan dan penugasan.
 
+<img width="1536" height="1024" alt="APD1" src="https://github.com/user-attachments/assets/33f4bed1-a468-40f4-bc74-b2491b8c0c10" />
+
+
 ### 1.5 Latihan
 
 1. Jelaskan perbedaan PTW dan LOTO.
