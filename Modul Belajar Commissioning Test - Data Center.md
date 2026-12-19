@@ -174,6 +174,9 @@ P&ID menggambarkan sistem pipa pendingin: chiller, pompa, valve, cooling tower, 
 
 Setiap peralatan punya kode unik (misalnya "GEN-01", "UPS-A1", "CH-02"). Pelajari penamaan di site Anda, karena semua form uji merujuk ke tag ini.
 
+<img width="1536" height="1024" alt="modul3" src="https://github.com/user-attachments/assets/47ef5eab-21c7-4b79-b781-995b1611f93f" />
+
+
 ### 3.4 Latihan
 
 1. Telusuri jalur listrik satu rak dari PLN sampai server, tulis urutannya.
