@@ -248,6 +248,10 @@ PLN (MV 20 kV) → Trafo → ATS ← Genset
 | UPS gagal | Beban pindah ke bypass atau ke UPS paralel pada desain redundan |
 | Satu jalur (A) mati pada 2N | Server tetap hidup lewat jalur B |
 
+
+<img width="1536" height="1024" alt="Sistem Listrik Data Center" src="https://github.com/user-attachments/assets/8e73a58c-958a-4205-926e-cbff73b67440" />
+
+
 ### 4.4 Latihan
 
 1. Jelaskan kenapa baterai UPS tidak dirancang untuk bertahan lama.
