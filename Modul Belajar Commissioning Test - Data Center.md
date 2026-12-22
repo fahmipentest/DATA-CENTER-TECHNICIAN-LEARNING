@@ -326,6 +326,7 @@ Catatan: pada gangguan listrik, pendingin yang lambat naik membuat suhu data hal
 
 <img width="1024" height="1536" alt="5  Chiller" src="https://github.com/user-attachments/assets/bd092ccc-9b9a-4f50-97a5-48ec0f86fbd5" />
 
+<img width="1024" height="1536" alt="5  CoolingTower" src="https://github.com/user-attachments/assets/0604b733-4b9d-489e-9daa-571c660bd0eb" />
 
 
 ### 5.7 Latihan
