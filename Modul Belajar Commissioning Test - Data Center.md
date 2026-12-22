@@ -322,6 +322,10 @@ ASHRAE TC 9.9 merekomendasikan suhu inlet server sekitar **18 sampai 27 °C**. B
 
 Catatan: pada gangguan listrik, pendingin yang lambat naik membuat suhu data hall naik cepat. Karena itu waktu restart chiller termasuk data penting.
 
+<img width="1536" height="1024" alt="Sistem Pendingin Data Center" src="https://github.com/user-attachments/assets/62c411ad-9c4e-418e-b501-896361591d07" />
+
+
+
 ### 5.7 Latihan
 
 1. Hitung Q dari aliran 8 L/detik dan ΔT 5 °C.
