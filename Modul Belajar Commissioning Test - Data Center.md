@@ -330,6 +330,13 @@ Catatan: pada gangguan listrik, pendingin yang lambat naik membuat suhu data hal
 # Cooling Tower
 <img width="1024" height="1536" alt="5  CoolingTower" src="https://github.com/user-attachments/assets/0604b733-4b9d-489e-9daa-571c660bd0eb" />
 
+# Pompa
+<img width="1024" height="1536" alt="5  Pompa" src="https://github.com/user-attachments/assets/9d835342-375d-438b-a722-8c82a6e81cdb" />
+
+# CRAH
+<img width="1024" height="1536" alt="5  CRAH" src="https://github.com/user-attachments/assets/f7a9a3b0-b37c-4fa6-9af4-2016da2df911" />
+
+
 
 ### 5.7 Latihan
 
