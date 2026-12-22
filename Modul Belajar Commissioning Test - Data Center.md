@@ -324,6 +324,8 @@ Catatan: pada gangguan listrik, pendingin yang lambat naik membuat suhu data hal
 
 <img width="1536" height="1024" alt="Sistem Pendingin Data Center" src="https://github.com/user-attachments/assets/62c411ad-9c4e-418e-b501-896361591d07" />
 
+<img width="1024" height="1536" alt="5  Chiller" src="https://github.com/user-attachments/assets/bd092ccc-9b9a-4f50-97a5-48ec0f86fbd5" />
+
 
 
 ### 5.7 Latihan
