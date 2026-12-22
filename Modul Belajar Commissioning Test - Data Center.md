@@ -334,7 +334,8 @@ Catatan: pada gangguan listrik, pendingin yang lambat naik membuat suhu data hal
 <img width="1024" height="1536" alt="5  Pompa" src="https://github.com/user-attachments/assets/9d835342-375d-438b-a722-8c82a6e81cdb" />
 
 # CRAH
-<img width="1024" height="1536" alt="5  CRAH" src="https://github.com/user-attachments/assets/f7a9a3b0-b37c-4fa6-9af4-2016da2df911" />
+<img width="832" height="1248" alt="5  CRAH1" src="https://github.com/user-attachments/assets/42f16428-e6f3-4cd1-bd25-bd274ff727e7" />
+
 
 
 
