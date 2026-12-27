@@ -369,6 +369,11 @@ Catatan: pada gangguan listrik, pendingin yang lambat naik membuat suhu data hal
 
 **Keamanan:** sistem ini adalah bagian dari OT (Operational Technology). Jaringannya sebaiknya dipisah dari jaringan IT biasa dan diakses seperlunya. Latar IT Anda berguna untuk memahami sisi ini.
 
+<img width="864" height="1152" alt="Gambar6_Cx" src="https://github.com/user-attachments/assets/aba0dcb9-1456-4185-9cd5-f9b39d839cc7" />
+
+
+
+
 ### Latihan
 
 1. Apa itu point-to-point check?
