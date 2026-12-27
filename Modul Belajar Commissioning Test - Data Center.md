@@ -429,6 +429,10 @@ Detail langkah, persentase, dan durasi ditentukan oleh test procedure proyek And
 
 **UPS:** uji transfer ke baterai, runtime pada beban tertentu, transfer ke bypass dan kembali, uji paralel dan load sharing, uji alarm.
 
+
+<img width="864" height="1152" alt="Gambar7_Cx" src="https://github.com/user-attachments/assets/f7b02c51-2a68-42a1-8bc1-476310643ecb" />
+
+
 ### 7.6 Latihan
 
 1. Apa beda L2 dan L3?
