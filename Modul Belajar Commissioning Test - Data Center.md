@@ -523,6 +523,11 @@ Setiap temuan memuat:
 - Format tabel konsisten, kolom satuan jelas
 - Freeze panes dan filter untuk data panjang
 
+
+<img width="864" height="1152" alt="Gambar9_Cx" src="https://github.com/user-attachments/assets/5ca6751d-4c85-4655-9c77-f7cd78c415b1" />
+
+
+
 ### 9.4 Latihan
 
 Tulis satu temuan punch list untuk skenario: label kabel di panel tidak sesuai gambar SLD.
