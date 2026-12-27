@@ -480,6 +480,11 @@ Pengoperasian alat uji pada sistem bertegangan hanya dilakukan oleh yang berwena
 | 10:15 | 25 |  |  |  |  |  |  |  |
 | 10:30 | 50 |  |  |  |  |  |  |  |
 
+
+<img width="864" height="1152" alt="Gambar8_Cx" src="https://github.com/user-attachments/assets/6e697c10-ec14-41ec-bcb6-3ec8026cc364" />
+
+
+
 ### 8.4 Latihan
 
 1. Kenapa angka janggal tidak boleh "diperbaiki" sendiri di form?
