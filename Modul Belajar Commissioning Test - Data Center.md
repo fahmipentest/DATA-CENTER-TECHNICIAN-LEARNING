@@ -544,6 +544,10 @@ Tulis satu temuan punch list untuk skenario: label kabel di panel tidak sesuai g
 - **Stamina:** uji panjang butuh tidur, makan, dan hidrasi yang cukup.
 - **Etika dan kerahasiaan:** desain dan data data center bersifat sensitif. Jangan mengambil foto atau membagikan gambar tanpa izin.
 
+
+<img width="864" height="1152" alt="Gambar10_Cx" src="https://github.com/user-attachments/assets/bafb6a4f-0a33-41ac-8dd8-8e08acc2a193" />
+
+
 ---
 
 ## Modul 11. Rencana Belajar 12 Minggu
